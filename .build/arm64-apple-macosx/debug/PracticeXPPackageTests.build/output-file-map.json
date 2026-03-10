@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/master.swiftdeps"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.dia"
+  }
+}

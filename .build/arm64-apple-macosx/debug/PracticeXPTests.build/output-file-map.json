@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/master.swiftdeps"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/LevelingCurveTests.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/StreakTrackerTests.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/TierSystemTests.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/XPEngineTests.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.dia"
+  }
+}

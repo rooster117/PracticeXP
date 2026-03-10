@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/master.swiftdeps"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/LevelingCurve.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/StreakTracker.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/TierSystem.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPEngine.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPResult.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.dia"
+  },
+  "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPStorage.swift": {
+    "dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.d",
+    "object": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.swift.o",
+    "swiftmodule": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage~partial.swiftmodule",
+    "swift-dependencies": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.swiftdeps",
+    "diagnostics": "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.dia"
+  }
+}

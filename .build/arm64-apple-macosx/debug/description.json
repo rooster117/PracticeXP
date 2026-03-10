@@ -1,0 +1,790 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.xctest/Contents/MacOS/PracticeXPPackageTests",
+      "packagePath" : "/Users/ryannewsome/Projects/PracticeXP",
+      "productName" : "PracticeXPPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.PracticeXP-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/sources",
+      "importPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/LevelingCurve.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/StreakTracker.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/TierSystem.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPResult.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "PracticeXP",
+      "moduleOutputPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXP.swiftmodule",
+      "objects" : [
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/include/PracticeXP-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "practicexp"
+      ],
+      "outputFileMapPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXP.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/LevelingCurve.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/StreakTracker.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/TierSystem.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPEngine.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPResult.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPStorage.swift"
+      ],
+      "tempsPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.PracticeXPPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/sources",
+      "importPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXPTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "PracticeXPPackageTests",
+      "moduleOutputPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXPPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/include/PracticeXPPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "practicexp"
+      ],
+      "outputFileMapPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXPPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.PracticeXPTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/sources",
+      "importPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/LevelingCurveTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/StreakTrackerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/TierSystemTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/XPEngineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXP.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "PracticeXPTests",
+      "moduleOutputPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXPTests.swiftmodule",
+      "objects" : [
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.swift.o",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "practicexp"
+      ],
+      "outputFileMapPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules/PracticeXPTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/LevelingCurveTests.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/StreakTrackerTests.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/TierSystemTests.swift",
+        "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/XPEngineTests.swift"
+      ],
+      "tempsPath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "PracticeXP" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PracticeXP",
+      "-package-name",
+      "practicexp",
+      "-c",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/LevelingCurve.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/StreakTracker.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/TierSystem.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPEngine.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPResult.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPStorage.swift",
+      "-I",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/include/PracticeXP-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "practicexp",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "PracticeXPPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PracticeXPPackageTests",
+      "-package-name",
+      "practicexp",
+      "-c",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/include/PracticeXPPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "practicexp",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "PracticeXPTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PracticeXPTests",
+      "-package-name",
+      "practicexp",
+      "-c",
+      "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/LevelingCurveTests.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/StreakTrackerTests.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/TierSystemTests.swift",
+      "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/XPEngineTests.swift",
+      "-I",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "practicexp",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "PracticeXP" : [
+
+    ],
+    "PracticeXPPackageTests" : [
+      "PracticeXPTests",
+      "PracticeXP"
+    ],
+    "PracticeXPTests" : [
+      "PracticeXP"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/LevelingCurve.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/StreakTracker.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/TierSystem.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPResult.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Sources/PracticeXP/XPStorage.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/sources"
+    },
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/sources"
+    },
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/LevelingCurve.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/StreakTracker.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/TierSystem.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPResult.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXP.build/XPStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/LevelingCurveTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/StreakTrackerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/TierSystemTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/XPEngineTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/LevelingCurveTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/StreakTrackerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/TierSystemTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ryannewsome/Projects/PracticeXP/Tests/PracticeXPTests/XPEngineTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/PracticeXPTests.build/sources"
+    },
+    "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/ryannewsome/Projects/PracticeXP/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
