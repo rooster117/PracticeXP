@@ -28,7 +28,7 @@ Add to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yourusername/PracticeXP.git", from: "1.0.0")
+    .package(url: "https://github.com/rooster117/PracticeXP.git", from: "1.0.0")
 ]
 ```
 
@@ -181,7 +181,7 @@ PracticeXP works for any app where users repeat exercises and you want to make p
 
 ## Credits
 
-Extracted from [Notevision](https://apps.apple.com/us/app/notevision-sight-reading/id874386416) by [Ryan Newsome](https://github.com/yourusername) — a piano sight-reading app with over 1 million downloads.
+Extracted from [Notevision](https://apps.apple.com/us/app/notevision-sight-reading/id874386416) by [Ryan Newsome](https://github.com/rooster117) — a piano sight-reading app with over 1 million downloads.
 
 ## License
 
