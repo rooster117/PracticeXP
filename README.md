@@ -7,6 +7,7 @@ Built from the XP engine powering [Notevision](https://apps.apple.com/us/app/not
 ![Swift 5.9+](https://img.shields.io/badge/Swift-5.9+-orange)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20macOS%20%7C%20tvOS%20%7C%20watchOS-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Built with PracticeXP](assets/built-with-practicexp.svg)](BUILT_WITH.md)
 
 ## Features
 
