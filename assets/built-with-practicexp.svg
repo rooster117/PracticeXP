@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="28" viewBox="0 0 200 28">
+  <rect width="200" height="28" rx="6" fill="#E8F0FE" stroke="#C4D7F2" stroke-width="1"/>
+  <rect width="76" height="28" rx="6" fill="#2563EB"/>
+  <rect x="70" width="6" height="28" fill="#2563EB"/>
+  <text x="38" y="18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">BUILT WITH</text>
+  <text x="138" y="18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#1E3A5F" text-anchor="middle">PracticeXP</text>
+</svg>
